@@ -78,4 +78,4 @@
 ## Инструкция по запуску
 
 ```bash
-dotnet run --project HSEBank/FinanceApp.csproj
+dotnet run --project HSEBankFinal/FinanceApp.csproj
